@@ -1,0 +1,9 @@
+# Runtime data (created automatically)
+data/*.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
