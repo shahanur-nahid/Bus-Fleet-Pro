@@ -41,14 +41,6 @@ bus-management/
 2. Copy this folder to `C:\xampp\htdocs\bus-management\`.
 3. Open: `http://localhost/bus-management/login.php`
 
-## Demo Login
-
-| Role    | Username   | Password   |
-|---------|------------|------------|
-| Owner   | `admin`    | `admin123` |
-| Manager | `manager1` | `mgr123`   |
-
-> ⚠️ Demo credentials only. Change them in `login.php` before any real use.
 
 ## Known Limitations / Future Work
 - Passwords are plain text in `login.php` → use `password_hash()` / `password_verify()`
